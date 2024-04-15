@@ -2,30 +2,7 @@
 ***
 ## Insumos
 ***
-**¿Que es POO?**
-
-
-
-**¿Cuales son los pilares fundamentales de la POO?**
-
-
-
-
-
-**¿Cuales son las definiciones para cada pilar fundamental de la POO?**
-
-
-
-**¿Por que los lenguajes orientados a objetos dan soporte a la POO?**
-
-
-
-
-**¿En que contextos es apropiado aplicar cada uno de los pilares fundamentales de la POO?**
-
-
-
-
+//ORGANIZADO GRAFICO DE LAS PREGUNTAS
 
 ***
 
