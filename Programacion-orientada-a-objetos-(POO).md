@@ -1,37 +1,39 @@
-# Programacion orientada a objetos (POO)
+# Programación orientada a objetos (POO)
 ***
 ## Insumos
 ***
-¿Que es POO?
+**¿Que es POO?**
 
 
 
-¿Cuales son los pilares fundamentales de la POO?
-
-
-
-
-
-¿Cuales son las definiciones para cada pilar fundamental de la POO?
-
-
-
-¿Por que los lenguajes orientados a objetos dan soporte a la POO?
+**¿Cuales son los pilares fundamentales de la POO?**
 
 
 
 
-¿En que contextos es apropiado aplicar cada uno de los pilares fundamentales de la POO?
+
+**¿Cuales son las definiciones para cada pilar fundamental de la POO?**
+
+
+
+**¿Por que los lenguajes orientados a objetos dan soporte a la POO?**
 
 
 
 
+**¿En que contextos es apropiado aplicar cada uno de los pilares fundamentales de la POO?**
+
+
+
+
+
+***
 
 ## Diagramas
 
 ***
 
-1. POO aplicado en una biblioteca virtual
+### **1. POO aplicado en una biblioteca virtual**
 
 Este diagrama muestra las clases que podria tener una biblioteca virtual, la cual consta de 3 clases principales, que se comunican entre si atreves de sus métodos, permitiendo la elaboracion de objetos utiles para diferencias a los usuarios y tipos de libros.
 
