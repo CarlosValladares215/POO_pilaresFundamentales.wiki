@@ -20,11 +20,15 @@ Este diagrama muestra las clases que podria tener una biblioteca virtual, la cua
 
 ![DiagramaBiblioteca](https://raw.githubusercontent.com/CarlosValladares215/POO_pilaresFundamentales/main/Diagramas/POO_EjemploN1.png)
 
-La clase libro es la encargada de manejar toda la interfaz de la biblioteca, en esta clase se encuentran detalladas las diversas categorías y autores de libros que la biblioteca posee. 
 
-La clase denominada "Libro" funciona como molde para generar objetos como libros, apartir de esta clase utilizando la herencia se pudo diseñar dos nuevas clases hijas apartir de la clase padre "libro".
-La funcion de la clase hija AudioLibro es creada porque existen algunos libros que pueden contener audio, mientras que la sub clase "LibrosEjercios" esta diseñada para los libros interactivos que contienen preguntas y respuestas
+En todo este diagrama la abstraccion ha servido para simplificar varias carácteristicas inecesarias que un libro posee en la vida real, solo agregando en su clase lo necesario para ser utilizado para la creacion de objetos o nuevas subclases a partir de la herencia, de la misma forma la herencia en este diagrama ha tenido un impacto positivo a la hora de necesitar nuevas sub lases que pudieran ser mas específicas en su trabajo
+Como por ejemplo, la clase hija denominada "LibroEjercios" hereda todas las propiedades y metodos de su clase padre para poder realizar preguntas de una manera mas interactiva de lo que haria un libro, es por eso que al ser tan específico se opto por generar una subclase. 
+
+Ademas para evitar de que cualquiera pudiera llamar a los metodos desde cualquer momento se utilizo el metodo del encapsulamiento, creando propiedades y metodos privados y protegidos de cualquier error que pueda pasar, optando por crear un metodo publico que actue como intermediario en las ocasiones que se necesite de la informacion guardada en las variables o si se necesita ejecutar un metodo en el momento adecuado
+
+Por otro lado el polimorfismo fue aplicado para hacer que las subclases generadas a partir de la herencia pudieran tener más formas de crear un objeto, haciendo que nuestro programa sea mas flexible
+
+Asi fue como se aplicaron los cuatro pilares de la POO, el siguiente diagrama muestra como serian los objetos creados apartir de las clases.
 
 
 
-Las clases
