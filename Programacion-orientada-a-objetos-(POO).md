@@ -1,8 +1,10 @@
 # Programación orientada a objetos (POO)
 ***
-## Insumos
+## Organizadores Graficos
 ***
-//ORGANIZADO GRAFICO DE LAS PREGUNTAS
+![OrganizadorGrafico1](https://raw.githubusercontent.com/CarlosValladares215/POO_pilaresFundamentales/main/OrganizadorG1.png)
+
+![OrganizadorGrafico2](https://raw.githubusercontent.com/CarlosValladares215/POO_pilaresFundamentales/main/OrganizadorG2.png)
 
 ***
 
