@@ -19,3 +19,12 @@ Este diagrama muestra las clases que podria tener una biblioteca virtual, la cua
 
 
 ![DiagramaBiblioteca](https://raw.githubusercontent.com/CarlosValladares215/POO_pilaresFundamentales/main/Diagramas/POO_EjemploN1.png)
+
+La clase libro es la encargada de manejar toda la interfaz de la biblioteca, en esta clase se encuentran detalladas las diversas categorías y autores de libros que la biblioteca posee. 
+
+La clase denominada "Libro" funciona como molde para generar objetos como libros, apartir de esta clase utilizando la herencia se pudo diseñar dos nuevas clases hijas apartir de la clase padre "libro".
+La funcion de la clase hija AudioLibro es creada porque existen algunos libros que pueden contener audio, mientras que la sub clase "LibrosEjercios" esta diseñada para los libros interactivos que contienen preguntas y respuestas
+
+
+
+Las clases
