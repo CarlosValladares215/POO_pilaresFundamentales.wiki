@@ -1,4 +1,4 @@
-Integrantes: 
+Integrantes: Martin Ruiz, Kevin Vicente, Carlos Valladares, Carlos Espinoza
 
 Ciclo: 2 Ciclo
 
