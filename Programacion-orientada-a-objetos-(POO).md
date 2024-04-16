@@ -31,4 +31,4 @@ Por otro lado el polimorfismo fue aplicado para hacer que las subclases generada
 Asi fue como se aplicaron los cuatro pilares de la POO, el siguiente diagrama muestra como serian los objetos creados apartir de las clases.
 
 
-
+![DiagramaObjetos](https://raw.githubusercontent.com/CarlosValladares215/POO_pilaresFundamentales/main/POO_Ejemplo1_Objetos.png)
